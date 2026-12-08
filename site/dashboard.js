@@ -77,13 +77,15 @@ function closeTool() {
 async function openTool(name) {
   closeTool();
   const token = generation;
-  const origin = controls.querySelector(name === 'plan' ? '#plan-open' : '#dispatch-open');
+  const origin = controls.querySelector('#' + name + '-open');
   tool.dataset.feature = 'loading';
   tool.hidden = false;
   tool.replaceChildren(node('p','正在加载功能',{role:'status'}));
   performance.mark(name + '-begin');
   try {
-    const feature = name === 'plan' ? await import('./planner.js') : await import('./dispatch.js');
+    const feature = name === 'plan' ? await import('./planner.js')
+      : name === 'walk' ? await import('./walk-desk.js')
+      : await import('./dispatch.js');
     if (token !== generation) return;
     const close = button('关闭','tool-close');
     close.addEventListener('click',() => {
@@ -132,9 +134,12 @@ async function boot() {
     plan.addEventListener('click',() => openTool('plan'));
     controls.append(plan);
     if (document.body.dataset.desk === 'true') {
-      const dispatch = button('发布变更','dispatch-open');
+      const dispatch = button('发布场次变更','dispatch-open');
       dispatch.addEventListener('click',() => openTool('dispatch'));
       controls.append(dispatch);
+      const walk = button('通路安排','walk-open');
+      walk.addEventListener('click',() => openTool('walk'));
+      controls.append(walk);
     }
     form.addEventListener('submit',event => {
       event.preventDefault();

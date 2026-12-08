@@ -5,10 +5,21 @@ export function createState(initial,rawPlan) {
   let active = {day:initial.day,version:initial.version,rows:[...initial.rows]};
   let plan = restorePlan(rawPlan);
   let recent = [];
+  let itineraryEvaluator = null;
   const callbacks = new Set();
 
   function announce(action) {
     for (const callback of callbacks) callback(action);
+  }
+
+  // 步行图只在打开计划时加载；计划模块注册带时段的衔接评估器，
+  // 未加载时仍使用基础步行时长编排，保证浏览与旧入口行为不变。
+  function setItineraryEvaluator(evaluator) {
+    itineraryEvaluator = typeof evaluator === 'function' ? evaluator : null;
+  }
+
+  function notify(action = 'walk') {
+    announce(action);
   }
 
   function receive(event) {
@@ -48,7 +59,7 @@ export function createState(initial,rawPlan) {
   }
 
   return {
-    receive,replace,choose,
+    receive,replace,choose,notify,setItineraryEvaluator,
     subscribe(callback) {
       callbacks.add(callback);
       return () => callbacks.delete(callback);
@@ -61,7 +72,9 @@ export function createState(initial,rawPlan) {
       return {...active,ids:[...plan.ids],stepFree:plan.stepFree,recent:[...recent]};
     },
     itinerary() {
-      return arrange(active.rows,plan.ids,plan.stepFree);
+      return itineraryEvaluator
+        ? itineraryEvaluator(active.rows,plan.ids,plan.stepFree)
+        : arrange(active.rows,plan.ids,plan.stepFree);
     },
     save() {
       return JSON.stringify(plan);

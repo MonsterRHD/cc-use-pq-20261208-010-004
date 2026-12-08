@@ -1,4 +1,5 @@
 import {arrange} from './itinerary.js';
+import {arrangeWalk} from './walk.js';
 import {day,findStage} from './program.js';
 import {ScheduleError} from './board.js';
 
@@ -30,13 +31,16 @@ export function fold(text) {
   return output.join('\r\n');
 }
 
-export function calendar(snapshot,selection) {
+export function calendar(snapshot,selection,walk=null) {
   if (!selection || selection.version !== snapshot.version) throw new ScheduleError(409,'请按最新赛程重新确认计划');
   if (!Array.isArray(selection.ids) || !selection.ids.length ||
       selection.ids.length > 24 || selection.ids.some(id => typeof id !== 'string') ||
       typeof selection.stepFree !== 'boolean') throw new ScheduleError(400,'需要可导出的场次');
-  const current = arrange(snapshot.rows,selection.ids,selection.stepFree);
-  if (!current.possible) throw new ScheduleError(422,'有场次无法赶到，调整后再导出');
+  // 通路安排只影响衔接判断；ICS 仍只包含场次本身，绝不把通道变更写成改期。
+  const current = walk
+    ? arrangeWalk(snapshot.rows,selection.ids,selection.stepFree,walk)
+    : arrange(snapshot.rows,selection.ids,selection.stepFree);
+  if (!current.possible) throw new ScheduleError(422,walk ? '当前步行通路下有场次无法赶到，调整后再导出' : '有场次无法赶到，调整后再导出');
   const head = [
     'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Festival Schedule//Local Edition//ZH',
     'CALSCALE:GREGORIAN','METHOD:PUBLISH',

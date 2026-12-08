@@ -1,0 +1,50 @@
+步行通路 Chromium 比对结果
+预算与业务结果通过
+
+full ea28bbf754b22b4a1f16a079d14923e9cee5ba8ddb0e173dd5cdda337a5fc3d2
+  PASS initialGzip 13828.00 / 14000
+  PASS allGzip 13828.00 / 32000
+  PASS walkPlanGzip 0.00 / 12000
+walk-normal [normal] Chromium 141.0.7390.37
+  PASS walkSnapshotBytes p90=1624.00 / 16000
+walk-detour [detour] Chromium 141.0.7390.37
+  PASS walkSnapshotBytes p90=1624.00 / 16000
+  PASS walkPropagationMs p90=104.86 / 7000
+  变更→提示传播 p50=104.9ms p90=104.9ms max=104.9ms
+walk-oneway [oneway] Chromium 141.0.7390.37
+  PASS walkSnapshotBytes p90=1624.00 / 16000
+  PASS walkPropagationMs p90=111.93 / 7000
+  变更→提示传播 p50=111.9ms p90=111.9ms max=111.9ms
+
+split f66e593f0b59b5c9c336483300da63733a70937eb4cf514c3ab861bd0871310d
+  PASS initialGzip 4899.00 / 14000
+  PASS allGzip 16485.00 / 32000
+  PASS walkPlanGzip 8354.00 / 12000
+walk-normal [normal] Chromium 141.0.7390.37
+  PASS walkSnapshotBytes p90=1624.00 / 16000
+walk-detour [detour] Chromium 141.0.7390.37
+  PASS walkSnapshotBytes p90=1624.00 / 16000
+  PASS walkPropagationMs p90=110.07 / 7000
+  变更→提示传播 p50=110.1ms p90=110.1ms max=110.1ms
+walk-oneway [oneway] Chromium 141.0.7390.37
+  PASS walkSnapshotBytes p90=1624.00 / 16000
+  PASS walkPropagationMs p90=112.65 / 7000
+  变更→提示传播 p50=112.6ms p90=112.6ms max=112.6ms
+
+split/full 业务观察一致；首屏 gzip 差值 -8929 字节
+walk-normal
+  walkSnapshotBytes 0.00
+  planMs 30.30
+  blockingMs 0.00
+walk-detour
+  walkSnapshotBytes 0.00
+  planMs 31.10
+  blockingMs 0.00
+  walkPropagationMs 5.21
+  deskWalkMs 27.50
+walk-oneway
+  walkSnapshotBytes 0.00
+  planMs 33.10
+  blockingMs 0.00
+  walkPropagationMs 0.72
+  deskWalkMs 27.00

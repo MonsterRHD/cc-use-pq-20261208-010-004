@@ -5,6 +5,8 @@ import {startVenue} from './schedule/http.js';
 import {examine} from './checks/examine.js';
 import {defaults} from './checks/scenarios.js';
 import {headline,validateReport} from './checks/report.js';
+import {examineWalk} from './checks/walk-accept.js';
+import {walkHeadline,validateWalkReport} from './checks/walk-report.js';
 
 const {positionals,values} = parseArgs({allowPositionals:true,options:{
   mode:{type:'string'},output:{type:'string'},directory:{type:'string'},config:{type:'string'},
@@ -12,7 +14,7 @@ const {positionals,values} = parseArgs({allowPositionals:true,options:{
 }});
 
 async function main() {
-  if (positionals.length !== 1) throw new Error('请指定 build、serve、accept 或 report');
+  if (positionals.length !== 1) throw new Error('请指定 build、serve、accept、walk-accept、report 或 walk-report');
   const [command] = positionals;
   const input = values.config ? JSON.parse(await readFile(values.config,'utf8')) : {};
   if (command === 'build') {
@@ -31,10 +33,21 @@ async function main() {
     console.log(headline(result.report));
     console.log(result.directory);
     if (!result.report.pass) process.exitCode = 2;
+  } else if (command === 'walk-accept') {
+    const result = await examineWalk({output:values.output ?? 'reports/walk',
+      limits:input.limits,modes:values.mode ? [values.mode] : ['full','split']});
+    console.log(walkHeadline(result.report));
+    console.log(result.directory);
+    if (!result.report.pass) process.exitCode = 2;
   } else if (command === 'report') {
     const report = JSON.parse(await readFile(values.report,'utf8'));
     validateReport(report);
     console.log(headline(report));
+    if (!report.pass) process.exitCode = 2;
+  } else if (command === 'walk-report') {
+    const report = JSON.parse(await readFile(values.report,'utf8'));
+    validateWalkReport(report);
+    console.log(walkHeadline(report));
     if (!report.pass) process.exitCode = 2;
   } else throw new Error('未知命令 ' + command);
 }

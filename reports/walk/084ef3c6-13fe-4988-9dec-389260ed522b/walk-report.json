@@ -1,0 +1,2686 @@
+{
+  "schema": "festival-walk-report/1",
+  "at": "2026-12-08T21:37:28.643Z",
+  "cases": [
+    {
+      "name": "walk-normal",
+      "case": "normal",
+      "width": 820,
+      "height": 760,
+      "latency": 20,
+      "kbps": 12000,
+      "cpu": 1,
+      "samples": 1
+    },
+    {
+      "name": "walk-detour",
+      "case": "detour",
+      "width": 820,
+      "height": 760,
+      "latency": 20,
+      "kbps": 12000,
+      "cpu": 1,
+      "samples": 1
+    },
+    {
+      "name": "walk-oneway",
+      "case": "oneway",
+      "width": 820,
+      "height": 760,
+      "latency": 20,
+      "kbps": 12000,
+      "cpu": 1,
+      "samples": 1
+    }
+  ],
+  "results": [
+    {
+      "footprint": {
+        "id": "ea28bbf754b22b4a1f16a079d14923e9cee5ba8ddb0e173dd5cdda337a5fc3d2",
+        "mode": "full",
+        "initialGzip": 13828,
+        "planGzip": 0,
+        "dispatchGzip": 0,
+        "allGzip": 13828
+      },
+      "limits": {
+        "initialGzip": 14000,
+        "allGzip": 32000,
+        "walkPlanGzip": 12000,
+        "walkPropagationMs": 7000,
+        "walkSnapshotBytes": 16000,
+        "walkBlockingMs": 800
+      },
+      "assetChecks": [
+        {
+          "name": "initialGzip",
+          "value": 13828,
+          "limit": 14000,
+          "pass": true
+        },
+        {
+          "name": "allGzip",
+          "value": 13828,
+          "limit": 32000,
+          "pass": true
+        },
+        {
+          "name": "walkPlanGzip",
+          "value": 0,
+          "limit": 12000,
+          "pass": true
+        }
+      ],
+      "cases": [
+        {
+          "spec": {
+            "name": "walk-normal",
+            "case": "normal",
+            "width": 820,
+            "height": 760,
+            "latency": 20,
+            "kbps": 12000,
+            "cpu": 1,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "walkSnapshotBytes": {
+              "count": 1,
+              "p50": 1624,
+              "p90": 1624,
+              "max": 1624
+            },
+            "planMs": {
+              "count": 1,
+              "p50": 0.6000000014901161,
+              "p90": 0.6000000014901161,
+              "max": 0.6000000014901161
+            },
+            "blockingMs": {
+              "count": 1,
+              "p50": 0,
+              "p90": 0,
+              "max": 0
+            }
+          },
+          "checks": [
+            {
+              "name": "walkSnapshotBytes",
+              "value": 1624,
+              "limit": 16000,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "spec": {
+            "name": "walk-detour",
+            "case": "detour",
+            "width": 820,
+            "height": 760,
+            "latency": 20,
+            "kbps": 12000,
+            "cpu": 1,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "walkSnapshotBytes": {
+              "count": 1,
+              "p50": 1624,
+              "p90": 1624,
+              "max": 1624
+            },
+            "planMs": {
+              "count": 1,
+              "p50": 0.7999999970197678,
+              "p90": 0.7999999970197678,
+              "max": 0.7999999970197678
+            },
+            "blockingMs": {
+              "count": 1,
+              "p50": 0,
+              "p90": 0,
+              "max": 0
+            },
+            "walkPropagationMs": {
+              "count": 1,
+              "p50": 104.86245899999994,
+              "p90": 104.86245899999994,
+              "max": 104.86245899999994
+            },
+            "deskWalkMs": {
+              "count": 1,
+              "p50": 1,
+              "p90": 1,
+              "max": 1
+            }
+          },
+          "checks": [
+            {
+              "name": "walkSnapshotBytes",
+              "value": 1624,
+              "limit": 16000,
+              "pass": true
+            },
+            {
+              "name": "walkPropagationMs",
+              "value": 104.86245899999994,
+              "limit": 7000,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "spec": {
+            "name": "walk-oneway",
+            "case": "oneway",
+            "width": 820,
+            "height": 760,
+            "latency": 20,
+            "kbps": 12000,
+            "cpu": 1,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "walkSnapshotBytes": {
+              "count": 1,
+              "p50": 1624,
+              "p90": 1624,
+              "max": 1624
+            },
+            "planMs": {
+              "count": 1,
+              "p50": 0.6999999955296516,
+              "p90": 0.6999999955296516,
+              "max": 0.6999999955296516
+            },
+            "blockingMs": {
+              "count": 1,
+              "p50": 0,
+              "p90": 0,
+              "max": 0
+            },
+            "walkPropagationMs": {
+              "count": 1,
+              "p50": 111.931376,
+              "p90": 111.931376,
+              "max": 111.931376
+            },
+            "deskWalkMs": {
+              "count": 1,
+              "p50": 1,
+              "p90": 1,
+              "max": 1
+            }
+          },
+          "checks": [
+            {
+              "name": "walkSnapshotBytes",
+              "value": 1624,
+              "limit": 16000,
+              "pass": true
+            },
+            {
+              "name": "walkPropagationMs",
+              "value": 111.931376,
+              "limit": 7000,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "footprint": {
+        "id": "f66e593f0b59b5c9c336483300da63733a70937eb4cf514c3ab861bd0871310d",
+        "mode": "split",
+        "initialGzip": 4899,
+        "planGzip": 8354,
+        "dispatchGzip": 1072,
+        "allGzip": 16485
+      },
+      "limits": {
+        "initialGzip": 14000,
+        "allGzip": 32000,
+        "walkPlanGzip": 12000,
+        "walkPropagationMs": 7000,
+        "walkSnapshotBytes": 16000,
+        "walkBlockingMs": 800
+      },
+      "assetChecks": [
+        {
+          "name": "initialGzip",
+          "value": 4899,
+          "limit": 14000,
+          "pass": true
+        },
+        {
+          "name": "allGzip",
+          "value": 16485,
+          "limit": 32000,
+          "pass": true
+        },
+        {
+          "name": "walkPlanGzip",
+          "value": 8354,
+          "limit": 12000,
+          "pass": true
+        }
+      ],
+      "cases": [
+        {
+          "spec": {
+            "name": "walk-normal",
+            "case": "normal",
+            "width": 820,
+            "height": 760,
+            "latency": 20,
+            "kbps": 12000,
+            "cpu": 1,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "walkSnapshotBytes": {
+              "count": 1,
+              "p50": 1624,
+              "p90": 1624,
+              "max": 1624
+            },
+            "planMs": {
+              "count": 1,
+              "p50": 30.899999998509884,
+              "p90": 30.899999998509884,
+              "max": 30.899999998509884
+            },
+            "blockingMs": {
+              "count": 1,
+              "p50": 0,
+              "p90": 0,
+              "max": 0
+            }
+          },
+          "checks": [
+            {
+              "name": "walkSnapshotBytes",
+              "value": 1624,
+              "limit": 16000,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "spec": {
+            "name": "walk-detour",
+            "case": "detour",
+            "width": 820,
+            "height": 760,
+            "latency": 20,
+            "kbps": 12000,
+            "cpu": 1,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "walkSnapshotBytes": {
+              "count": 1,
+              "p50": 1624,
+              "p90": 1624,
+              "max": 1624
+            },
+            "planMs": {
+              "count": 1,
+              "p50": 31.899999998509884,
+              "p90": 31.899999998509884,
+              "max": 31.899999998509884
+            },
+            "blockingMs": {
+              "count": 1,
+              "p50": 0,
+              "p90": 0,
+              "max": 0
+            },
+            "walkPropagationMs": {
+              "count": 1,
+              "p50": 110.0714579999999,
+              "p90": 110.0714579999999,
+              "max": 110.0714579999999
+            },
+            "deskWalkMs": {
+              "count": 1,
+              "p50": 28.5,
+              "p90": 28.5,
+              "max": 28.5
+            }
+          },
+          "checks": [
+            {
+              "name": "walkSnapshotBytes",
+              "value": 1624,
+              "limit": 16000,
+              "pass": true
+            },
+            {
+              "name": "walkPropagationMs",
+              "value": 110.0714579999999,
+              "limit": 7000,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "spec": {
+            "name": "walk-oneway",
+            "case": "oneway",
+            "width": 820,
+            "height": 760,
+            "latency": 20,
+            "kbps": 12000,
+            "cpu": 1,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "walkSnapshotBytes": {
+              "count": 1,
+              "p50": 1624,
+              "p90": 1624,
+              "max": 1624
+            },
+            "planMs": {
+              "count": 1,
+              "p50": 33.79999999701977,
+              "p90": 33.79999999701977,
+              "max": 33.79999999701977
+            },
+            "blockingMs": {
+              "count": 1,
+              "p50": 0,
+              "p90": 0,
+              "max": 0
+            },
+            "walkPropagationMs": {
+              "count": 1,
+              "p50": 112.6469589999997,
+              "p90": 112.6469589999997,
+              "max": 112.6469589999997
+            },
+            "deskWalkMs": {
+              "count": 1,
+              "p50": 28,
+              "p90": 28,
+              "max": 28
+            }
+          },
+          "checks": [
+            {
+              "name": "walkSnapshotBytes",
+              "value": 1624,
+              "limit": 16000,
+              "pass": true
+            },
+            {
+              "name": "walkPropagationMs",
+              "value": 112.6469589999997,
+              "limit": 7000,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "evidence": [
+    {
+      "manifest": {
+        "schema": 1,
+        "mode": "full",
+        "entry": "chunks/dashboard-96bc785b.js",
+        "features": {
+          "plan": "chunks/dashboard-96bc785b.js",
+          "dispatch": "chunks/dashboard-96bc785b.js"
+        },
+        "assets": {
+          "chunks/dashboard-96bc785b.js": {
+            "size": 46062,
+            "gzip": 13828,
+            "brotli": 11689,
+            "sha": "5d20940181143a86b6f17c5687ffbbc218b602c2744ddb6fb2d1427f0423f8a9",
+            "imports": [],
+            "dynamic": [],
+            "modules": [
+              "schedule/itinerary.js",
+              "schedule/program.js",
+              "schedule/walk.js",
+              "site/dashboard.js",
+              "site/dispatch.js",
+              "site/dom.js",
+              "site/export.js",
+              "site/planner.js",
+              "site/state.js",
+              "site/walk-desk.js",
+              "site/walk-plan.js"
+            ]
+          },
+          "festival.css": {
+            "size": 2895,
+            "gzip": 1124,
+            "brotli": 955,
+            "sha": "e47a378fe49c1c9d0c6ad2378af7d43d0071f9ffb486b5f70da2cfc6175a4340",
+            "imports": [],
+            "dynamic": [],
+            "modules": []
+          }
+        },
+        "id": "ea28bbf754b22b4a1f16a079d14923e9cee5ba8ddb0e173dd5cdda337a5fc3d2"
+      },
+      "samples": [
+        {
+          "build": "ea28bbf754b22b4a1f16a079d14923e9cee5ba8ddb0e173dd5cdda337a5fc3d2",
+          "mode": "full",
+          "browser": "141.0.7390.37",
+          "name": "walk-normal",
+          "case": "normal",
+          "number": 1,
+          "observed": {
+            "before": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            },
+            "after": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            }
+          },
+          "propagationMs": null,
+          "deskPostMs": null,
+          "walkTiming": [
+            {
+              "duration": 27.600000001490116,
+              "transfer": 1924,
+              "decoded": 1624
+            }
+          ],
+          "guestFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 89.79999999701977,
+                "elapsed": 89.79999999701977
+              },
+              {
+                "name": "plan",
+                "begin": 221.79999999701977,
+                "end": 222.39999999850988,
+                "elapsed": 0.6000000014901161
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 25.5,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-96bc785b.js",
+                "start": 25.799999997019768,
+                "transfer": 11989,
+                "encoded": 11689,
+                "dec": 46062,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 61.79999999701977,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 74.39999999850988,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "api/walk",
+                "start": 222.19999999552965,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "plan"
+              }
+            ],
+            "navigation": 1171,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 89.79999999701977
+              },
+              {
+                "name": "plan-begin",
+                "time": 221.79999999701977
+              },
+              {
+                "name": "plan-ready",
+                "time": 222.39999999850988
+              }
+            ],
+            "longWork": []
+          },
+          "deskFacts": null,
+          "walkLive": {
+            "connections": 1,
+            "snapshots": 0,
+            "replayed": 0,
+            "changes": 0
+          },
+          "requests": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 871
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-96bc785b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11689
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            }
+          ],
+          "requestFacts": {
+            "snapshot": {
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            "change": [],
+            "live": [
+              {
+                "method": "GET",
+                "status": null,
+                "bytes": 0
+              }
+            ],
+            "scheduleChanges": 0,
+            "program": 1
+          }
+        },
+        {
+          "build": "ea28bbf754b22b4a1f16a079d14923e9cee5ba8ddb0e173dd5cdda337a5fc3d2",
+          "mode": "full",
+          "browser": "141.0.7390.37",
+          "name": "walk-detour",
+          "case": "detour",
+          "number": 1,
+          "observed": {
+            "before": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            },
+            "after": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "true",
+                "routeKey": "ch-court-hall+ch-court-gallery",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅原路通道依据有效时段 09:05–09:35 暂停通行；原路需等待开放，预计 09:49 抵达；绕远路线 庭院西甬道 → 南环廊 可立即出发，步行 18 分钟，预计 09:28 抵达。按实际抵达时间比较，改线更早，仍能赶上 09:30 开场。推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。09:05–09:35 暂停通行 · 中央连廊临时封闭，观众改走庭院环线"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-court-hall+ch-court-gallery",
+                  "arrival": "568",
+                  "walk": "18",
+                  "wait": "0",
+                  "departBy": "552",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）"
+                },
+                {
+                  "role": "usual",
+                  "key": "ch-main",
+                  "arrival": "589",
+                  "walk": "14",
+                  "wait": "25",
+                  "departBy": "556",
+                  "timing": "wait",
+                  "text": "原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。"
+                }
+              ],
+              "windows": [
+                {
+                  "edge": "ch-main",
+                  "mode": "closed",
+                  "dir": "",
+                  "start": "545",
+                  "end": "575",
+                  "text": "09:05–09:35 暂停通行 · 中央连廊临时封闭，观众改走庭院环线"
+                }
+              ]
+            }
+          },
+          "propagationMs": 104.86245899999994,
+          "deskPostMs": 27,
+          "walkTiming": [
+            {
+              "duration": 28.100000001490116,
+              "transfer": 1924,
+              "decoded": 1624
+            }
+          ],
+          "guestFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 91,
+                "elapsed": 91
+              },
+              {
+                "name": "plan",
+                "begin": 226.79999999701977,
+                "end": 227.59999999403954,
+                "elapsed": 0.7999999970197678
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 27.399999998509884,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-96bc785b.js",
+                "start": 27.599999994039536,
+                "transfer": 11989,
+                "encoded": 11689,
+                "dec": 46062,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 63.19999999552965,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 72.89999999850988,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "api/walk",
+                "start": 227.19999999552965,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "plan"
+              }
+            ],
+            "navigation": 1171,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 91
+              },
+              {
+                "name": "plan-begin",
+                "time": 226.79999999701977
+              },
+              {
+                "name": "plan-ready",
+                "time": 227.59999999403954
+              }
+            ],
+            "longWork": []
+          },
+          "deskFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 92.10000000149012,
+                "elapsed": 92.10000000149012
+              },
+              {
+                "name": "walk",
+                "begin": 163.39999999850988,
+                "end": 164.39999999850988,
+                "elapsed": 1
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 27.399999998509884,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-96bc785b.js",
+                "start": 27.600000001490116,
+                "transfer": 11989,
+                "encoded": 11689,
+                "dec": 46062,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 63,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 72.39999999850988,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "api/walk",
+                "start": 164.29999999701977,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "walk"
+              },
+              {
+                "name": "api/walk-change",
+                "start": 229.89999999850988,
+                "transfer": 460,
+                "encoded": 160,
+                "dec": 160,
+                "stage": "idle"
+              }
+            ],
+            "navigation": 1170,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 92.10000000149012
+              },
+              {
+                "name": "walk-begin",
+                "time": 163.39999999850988
+              },
+              {
+                "name": "walk-ready",
+                "time": 164.39999999850988
+              }
+            ],
+            "longWork": []
+          },
+          "walkLive": {
+            "connections": 1,
+            "snapshots": 0,
+            "replayed": 0,
+            "changes": 1
+          },
+          "requests": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 871
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-96bc785b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11689
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/desk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 870
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-96bc785b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11689
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-change",
+              "method": "POST",
+              "status": 200,
+              "bytes": 160
+            }
+          ],
+          "requestFacts": {
+            "snapshot": {
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            "change": [
+              {
+                "method": "POST",
+                "status": 200,
+                "bytes": 160
+              }
+            ],
+            "live": [
+              {
+                "method": "GET",
+                "status": null,
+                "bytes": 0
+              }
+            ],
+            "scheduleChanges": 0,
+            "program": 2
+          }
+        },
+        {
+          "build": "ea28bbf754b22b4a1f16a079d14923e9cee5ba8ddb0e173dd5cdda337a5fc3d2",
+          "mode": "full",
+          "browser": "141.0.7390.37",
+          "name": "walk-oneway",
+          "case": "oneway",
+          "number": 1,
+          "observed": {
+            "before": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            },
+            "after": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "true",
+                "routeKey": "ch-court-hall+ch-court-gallery",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅原路通道依据有效时段 09:05–09:35 只出不进（仅 交流展厅 → 竞赛大厅）；原路需等待开放，预计 09:49 抵达；绕远路线 庭院西甬道 → 南环廊 可立即出发，步行 18 分钟，预计 09:28 抵达。按实际抵达时间比较，改线更早，仍能赶上 09:30 开场。推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。09:05–09:35 只出不进（仅允许 交流展厅 → 竞赛大厅 方向） · 中央连廊临时改为只出不进"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-court-hall+ch-court-gallery",
+                  "arrival": "568",
+                  "walk": "18",
+                  "wait": "0",
+                  "departBy": "552",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）"
+                },
+                {
+                  "role": "usual",
+                  "key": "ch-main",
+                  "arrival": "589",
+                  "walk": "14",
+                  "wait": "25",
+                  "departBy": "556",
+                  "timing": "wait",
+                  "text": "原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。"
+                }
+              ],
+              "windows": [
+                {
+                  "edge": "ch-main",
+                  "mode": "exit-only",
+                  "dir": "gallery->hall",
+                  "start": "545",
+                  "end": "575",
+                  "text": "09:05–09:35 只出不进（仅允许 交流展厅 → 竞赛大厅 方向） · 中央连廊临时改为只出不进"
+                }
+              ]
+            }
+          },
+          "propagationMs": 111.931376,
+          "deskPostMs": 26.600000001490116,
+          "walkTiming": [
+            {
+              "duration": 25.899999998509884,
+              "transfer": 1924,
+              "decoded": 1624
+            }
+          ],
+          "guestFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 91.20000000298023,
+                "elapsed": 91.20000000298023
+              },
+              {
+                "name": "plan",
+                "begin": 231.30000000447035,
+                "end": 232,
+                "elapsed": 0.6999999955296516
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 28.600000001490116,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-96bc785b.js",
+                "start": 28.700000002980232,
+                "transfer": 11989,
+                "encoded": 11689,
+                "dec": 46062,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 64.70000000298023,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 73.80000000447035,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "api/walk",
+                "start": 231.70000000298023,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "plan"
+              }
+            ],
+            "navigation": 1171,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 91.20000000298023
+              },
+              {
+                "name": "plan-begin",
+                "time": 231.30000000447035
+              },
+              {
+                "name": "plan-ready",
+                "time": 232
+              }
+            ],
+            "longWork": []
+          },
+          "deskFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 91.80000000447035,
+                "elapsed": 91.80000000447035
+              },
+              {
+                "name": "walk",
+                "begin": 153.10000000149012,
+                "end": 154.10000000149012,
+                "elapsed": 1
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 28.399999998509884,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-96bc785b.js",
+                "start": 28.600000001490116,
+                "transfer": 11989,
+                "encoded": 11689,
+                "dec": 46062,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 64.80000000447035,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 74,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "api/walk",
+                "start": 154.10000000149012,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "walk"
+              },
+              {
+                "name": "api/walk-change",
+                "start": 237.89999999850988,
+                "transfer": 459,
+                "encoded": 159,
+                "dec": 159,
+                "stage": "idle"
+              }
+            ],
+            "navigation": 1170,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 91.80000000447035
+              },
+              {
+                "name": "walk-begin",
+                "time": 153.10000000149012
+              },
+              {
+                "name": "walk-ready",
+                "time": 154.10000000149012
+              }
+            ],
+            "longWork": []
+          },
+          "walkLive": {
+            "connections": 1,
+            "snapshots": 0,
+            "replayed": 0,
+            "changes": 1
+          },
+          "requests": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 871
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-96bc785b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11689
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/desk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 870
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-96bc785b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11689
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-change",
+              "method": "POST",
+              "status": 200,
+              "bytes": 159
+            }
+          ],
+          "requestFacts": {
+            "snapshot": {
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            "change": [
+              {
+                "method": "POST",
+                "status": 200,
+                "bytes": 159
+              }
+            ],
+            "live": [
+              {
+                "method": "GET",
+                "status": null,
+                "bytes": 0
+              }
+            ],
+            "scheduleChanges": 0,
+            "program": 2
+          }
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "mode": "split",
+        "entry": "chunks/dashboard-7e249482.js",
+        "features": {
+          "dispatch": "chunks/dispatch-bba8b191.js",
+          "plan": "chunks/planner-baaba90b.js"
+        },
+        "assets": {
+          "chunks/dashboard-7e249482.js": {
+            "size": 13354,
+            "gzip": 4899,
+            "brotli": 4067,
+            "sha": "55aba2a3ef01f00876928fb1635731f3055ae25fa6222a0ef8d6ad1d10f44767",
+            "imports": [],
+            "dynamic": [
+              "chunks/planner-baaba90b.js",
+              "chunks/walk-desk-b05235fc.js",
+              "chunks/dispatch-bba8b191.js"
+            ],
+            "modules": [
+              "schedule/itinerary.js",
+              "schedule/program.js",
+              "site/dashboard.js",
+              "site/dom.js",
+              "site/state.js"
+            ]
+          },
+          "chunks/dispatch-bba8b191.js": {
+            "size": 2417,
+            "gzip": 1072,
+            "brotli": 844,
+            "sha": "32976fbf9f68f4eac070ea3748288e1bc429455bb8ccb8acec99218411b95949",
+            "imports": [
+              "chunks/dashboard-7e249482.js"
+            ],
+            "dynamic": [],
+            "modules": [
+              "site/dispatch.js"
+            ]
+          },
+          "chunks/planner-baaba90b.js": {
+            "size": 24972,
+            "gzip": 8354,
+            "brotli": 7067,
+            "sha": "50c87ca6c83d4cbef61f0d4faa5ed1de6604c04290f7463275bfa99b62a8180a",
+            "imports": [
+              "chunks/dashboard-7e249482.js"
+            ],
+            "dynamic": [],
+            "modules": [
+              "schedule/walk.js",
+              "site/export.js",
+              "site/planner.js",
+              "site/walk-plan.js"
+            ]
+          },
+          "chunks/walk-desk-b05235fc.js": {
+            "size": 5604,
+            "gzip": 2160,
+            "brotli": 1732,
+            "sha": "721402ee6dc388bf081925c5af3b536934695ce7cf7bbf51bfd6d1240b884694",
+            "imports": [
+              "chunks/dashboard-7e249482.js"
+            ],
+            "dynamic": [],
+            "modules": [
+              "site/walk-desk.js"
+            ]
+          },
+          "festival.css": {
+            "size": 2895,
+            "gzip": 1124,
+            "brotli": 955,
+            "sha": "e47a378fe49c1c9d0c6ad2378af7d43d0071f9ffb486b5f70da2cfc6175a4340",
+            "imports": [],
+            "dynamic": [],
+            "modules": []
+          }
+        },
+        "id": "f66e593f0b59b5c9c336483300da63733a70937eb4cf514c3ab861bd0871310d"
+      },
+      "samples": [
+        {
+          "build": "f66e593f0b59b5c9c336483300da63733a70937eb4cf514c3ab861bd0871310d",
+          "mode": "split",
+          "browser": "141.0.7390.37",
+          "name": "walk-normal",
+          "case": "normal",
+          "number": 1,
+          "observed": {
+            "before": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            },
+            "after": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            }
+          },
+          "propagationMs": null,
+          "deskPostMs": null,
+          "walkTiming": [
+            {
+              "duration": 26.700000002980232,
+              "transfer": 1924,
+              "decoded": 1624
+            }
+          ],
+          "guestFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 85.69999999552965,
+                "elapsed": 85.69999999552965
+              },
+              {
+                "name": "plan",
+                "begin": 237.29999999701977,
+                "end": 268.19999999552965,
+                "elapsed": 30.899999998509884
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 25.899999998509884,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-7e249482.js",
+                "start": 26,
+                "transfer": 4367,
+                "encoded": 4067,
+                "dec": 13354,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 56.69999999552965,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 66,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/planner-baaba90b.js",
+                "start": 237.5,
+                "transfer": 7367,
+                "encoded": 7067,
+                "dec": 24972,
+                "stage": "plan"
+              },
+              {
+                "name": "api/walk",
+                "start": 267.79999999701977,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "plan"
+              }
+            ],
+            "navigation": 1171,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 85.69999999552965
+              },
+              {
+                "name": "plan-begin",
+                "time": 237.29999999701977
+              },
+              {
+                "name": "plan-ready",
+                "time": 268.19999999552965
+              }
+            ],
+            "longWork": []
+          },
+          "deskFacts": null,
+          "walkLive": {
+            "connections": 1,
+            "snapshots": 0,
+            "replayed": 0,
+            "changes": 0
+          },
+          "requests": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 871
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-7e249482.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 4067
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/chunks/planner-baaba90b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 7067
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            }
+          ],
+          "requestFacts": {
+            "snapshot": {
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            "change": [],
+            "live": [
+              {
+                "method": "GET",
+                "status": null,
+                "bytes": 0
+              }
+            ],
+            "scheduleChanges": 0,
+            "program": 1
+          }
+        },
+        {
+          "build": "f66e593f0b59b5c9c336483300da63733a70937eb4cf514c3ab861bd0871310d",
+          "mode": "split",
+          "browser": "141.0.7390.37",
+          "name": "walk-detour",
+          "case": "detour",
+          "number": 1,
+          "observed": {
+            "before": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            },
+            "after": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "true",
+                "routeKey": "ch-court-hall+ch-court-gallery",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅原路通道依据有效时段 09:05–09:35 暂停通行；原路需等待开放，预计 09:49 抵达；绕远路线 庭院西甬道 → 南环廊 可立即出发，步行 18 分钟，预计 09:28 抵达。按实际抵达时间比较，改线更早，仍能赶上 09:30 开场。推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。09:05–09:35 暂停通行 · 中央连廊临时封闭，观众改走庭院环线"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-court-hall+ch-court-gallery",
+                  "arrival": "568",
+                  "walk": "18",
+                  "wait": "0",
+                  "departBy": "552",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）"
+                },
+                {
+                  "role": "usual",
+                  "key": "ch-main",
+                  "arrival": "589",
+                  "walk": "14",
+                  "wait": "25",
+                  "departBy": "556",
+                  "timing": "wait",
+                  "text": "原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。"
+                }
+              ],
+              "windows": [
+                {
+                  "edge": "ch-main",
+                  "mode": "closed",
+                  "dir": "",
+                  "start": "545",
+                  "end": "575",
+                  "text": "09:05–09:35 暂停通行 · 中央连廊临时封闭，观众改走庭院环线"
+                }
+              ]
+            }
+          },
+          "propagationMs": 110.0714579999999,
+          "deskPostMs": 27.100000001490116,
+          "walkTiming": [
+            {
+              "duration": 27.899999998509884,
+              "transfer": 1924,
+              "decoded": 1624
+            }
+          ],
+          "guestFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 85.29999999701977,
+                "elapsed": 85.29999999701977
+              },
+              {
+                "name": "plan",
+                "begin": 222.60000000149012,
+                "end": 254.5,
+                "elapsed": 31.899999998509884
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 25.100000001490116,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-7e249482.js",
+                "start": 25.299999997019768,
+                "transfer": 4367,
+                "encoded": 4067,
+                "dec": 13354,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 57.19999999552965,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 69.19999999552965,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/planner-baaba90b.js",
+                "start": 222.89999999850988,
+                "transfer": 7367,
+                "encoded": 7067,
+                "dec": 24972,
+                "stage": "plan"
+              },
+              {
+                "name": "api/walk",
+                "start": 254.10000000149012,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "plan"
+              }
+            ],
+            "navigation": 1171,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 85.29999999701977
+              },
+              {
+                "name": "plan-begin",
+                "time": 222.60000000149012
+              },
+              {
+                "name": "plan-ready",
+                "time": 254.5
+              }
+            ],
+            "longWork": []
+          },
+          "deskFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 85.70000000298023,
+                "elapsed": 85.70000000298023
+              },
+              {
+                "name": "walk",
+                "begin": 157,
+                "end": 185.5,
+                "elapsed": 28.5
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 24.899999998509884,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-7e249482.js",
+                "start": 25.100000001490116,
+                "transfer": 4367,
+                "encoded": 4067,
+                "dec": 13354,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 57.899999998509884,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 67.39999999850988,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/walk-desk-b05235fc.js",
+                "start": 157.10000000149012,
+                "transfer": 2032,
+                "encoded": 1732,
+                "dec": 5604,
+                "stage": "walk"
+              },
+              {
+                "name": "api/walk",
+                "start": 185.39999999850988,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "walk"
+              },
+              {
+                "name": "api/walk-change",
+                "start": 287.1000000014901,
+                "transfer": 460,
+                "encoded": 160,
+                "dec": 160,
+                "stage": "idle"
+              }
+            ],
+            "navigation": 1170,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 85.70000000298023
+              },
+              {
+                "name": "walk-begin",
+                "time": 157
+              },
+              {
+                "name": "walk-ready",
+                "time": 185.5
+              }
+            ],
+            "longWork": []
+          },
+          "walkLive": {
+            "connections": 1,
+            "snapshots": 0,
+            "replayed": 0,
+            "changes": 1
+          },
+          "requests": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 871
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-7e249482.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 4067
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/chunks/planner-baaba90b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 7067
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/desk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 870
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-7e249482.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 4067
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/chunks/walk-desk-b05235fc.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1732
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-change",
+              "method": "POST",
+              "status": 200,
+              "bytes": 160
+            }
+          ],
+          "requestFacts": {
+            "snapshot": {
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            "change": [
+              {
+                "method": "POST",
+                "status": 200,
+                "bytes": 160
+              }
+            ],
+            "live": [
+              {
+                "method": "GET",
+                "status": null,
+                "bytes": 0
+              }
+            ],
+            "scheduleChanges": 0,
+            "program": 2
+          }
+        },
+        {
+          "build": "f66e593f0b59b5c9c336483300da63733a70937eb4cf514c3ab861bd0871310d",
+          "mode": "split",
+          "browser": "141.0.7390.37",
+          "name": "walk-oneway",
+          "case": "oneway",
+          "number": 1,
+          "observed": {
+            "before": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "false",
+                "routeKey": "ch-main",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅走 中央连廊，步行 14 分钟，预计 09:24 抵达，可赶上 09:30 开场。推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-main",
+                  "arrival": "564",
+                  "walk": "14",
+                  "wait": "0",
+                  "departBy": "556",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 预计 09:24 抵达最迟出发 09:16（按 09:30 开场倒推）"
+                }
+              ],
+              "windows": []
+            },
+            "after": {
+              "possible": "true",
+              "selected": "2",
+              "bodyVersion": "1",
+              "stops": [
+                "opening",
+                "curator"
+              ],
+              "segment": {
+                "walkSegment": "opening->curator",
+                "before": "opening",
+                "after": "curator",
+                "verdict": "ok",
+                "rerouted": "true",
+                "routeKey": "ch-court-hall+ch-court-gallery",
+                "text": "09:10 竞赛大厅  →  09:30 交流展厅原路通道依据有效时段 09:05–09:35 只出不进（仅 交流展厅 → 竞赛大厅）；原路需等待开放，预计 09:49 抵达；绕远路线 庭院西甬道 → 南环廊 可立即出发，步行 18 分钟，预计 09:28 抵达。按实际抵达时间比较，改线更早，仍能赶上 09:30 开场。推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。09:05–09:35 只出不进（仅允许 交流展厅 → 竞赛大厅 方向） · 中央连廊临时改为只出不进"
+              },
+              "routes": [
+                {
+                  "role": "recommended",
+                  "key": "ch-court-hall+ch-court-gallery",
+                  "arrival": "568",
+                  "walk": "18",
+                  "wait": "0",
+                  "departBy": "552",
+                  "timing": "now",
+                  "text": "推荐实际路线 · 庭院西甬道 → 南环廊入口走向：竞赛大厅西门 → 演示庭院东门 → 演示庭院西门 → 交流展厅南门步行 18 分钟（无台阶） · 预计 09:28 抵达最迟出发 09:12（按 09:30 开场倒推）"
+                },
+                {
+                  "role": "usual",
+                  "key": "ch-main",
+                  "arrival": "589",
+                  "walk": "14",
+                  "wait": "25",
+                  "departBy": "556",
+                  "timing": "wait",
+                  "text": "原常用路线 · 中央连廊入口走向：竞赛大厅正门 → 交流展厅正门步行 14 分钟（无台阶） · 需按有效时段等待 25 分钟 · 预计 09:49 抵达最迟出发 09:16（按 09:30 开场倒推）原路即使等待开放，预计抵达也晚于开场。"
+                }
+              ],
+              "windows": [
+                {
+                  "edge": "ch-main",
+                  "mode": "exit-only",
+                  "dir": "gallery->hall",
+                  "start": "545",
+                  "end": "575",
+                  "text": "09:05–09:35 只出不进（仅允许 交流展厅 → 竞赛大厅 方向） · 中央连廊临时改为只出不进"
+                }
+              ]
+            }
+          },
+          "propagationMs": 112.6469589999997,
+          "deskPostMs": 25.200000002980232,
+          "walkTiming": [
+            {
+              "duration": 28.700000002980232,
+              "transfer": 1924,
+              "decoded": 1624
+            }
+          ],
+          "guestFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 80.5,
+                "elapsed": 80.5
+              },
+              {
+                "name": "plan",
+                "begin": 212.80000000447035,
+                "end": 246.60000000149012,
+                "elapsed": 33.79999999701977
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 25.400000005960464,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-7e249482.js",
+                "start": 25.5,
+                "transfer": 4367,
+                "encoded": 4067,
+                "dec": 13354,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 55.400000005960464,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 66.40000000596046,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/planner-baaba90b.js",
+                "start": 213,
+                "transfer": 7367,
+                "encoded": 7067,
+                "dec": 24972,
+                "stage": "plan"
+              },
+              {
+                "name": "api/walk",
+                "start": 246.20000000298023,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "plan"
+              }
+            ],
+            "navigation": 1171,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 80.5
+              },
+              {
+                "name": "plan-begin",
+                "time": 212.80000000447035
+              },
+              {
+                "name": "plan-ready",
+                "time": 246.60000000149012
+              }
+            ],
+            "longWork": []
+          },
+          "deskFacts": {
+            "descriptions": [
+              {
+                "name": "home",
+                "begin": 0,
+                "end": 87.80000000447035,
+                "elapsed": 87.80000000447035
+              },
+              {
+                "name": "walk",
+                "begin": 165.20000000298023,
+                "end": 193.20000000298023,
+                "elapsed": 28
+              }
+            ],
+            "resources": [
+              {
+                "name": "festival.css",
+                "start": 26.100000001490116,
+                "transfer": 1255,
+                "encoded": 955,
+                "dec": 2895,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/dashboard-7e249482.js",
+                "start": 26.200000002980232,
+                "transfer": 4367,
+                "encoded": 4067,
+                "dec": 13354,
+                "stage": "home"
+              },
+              {
+                "name": "api/program",
+                "start": 59.30000000447035,
+                "transfer": 1646,
+                "encoded": 1346,
+                "dec": 1346,
+                "stage": "home"
+              },
+              {
+                "name": "favicon.ico",
+                "start": 68.40000000596046,
+                "transfer": 300,
+                "encoded": 0,
+                "dec": 0,
+                "stage": "home"
+              },
+              {
+                "name": "chunks/walk-desk-b05235fc.js",
+                "start": 165.30000000447035,
+                "transfer": 2032,
+                "encoded": 1732,
+                "dec": 5604,
+                "stage": "walk"
+              },
+              {
+                "name": "api/walk",
+                "start": 193.10000000149012,
+                "transfer": 1924,
+                "encoded": 1624,
+                "dec": 1624,
+                "stage": "walk"
+              },
+              {
+                "name": "api/walk-change",
+                "start": 297.1000000014901,
+                "transfer": 459,
+                "encoded": 159,
+                "dec": 159,
+                "stage": "idle"
+              }
+            ],
+            "navigation": 1170,
+            "blocking": 0,
+            "marks": [
+              {
+                "name": "program-ready",
+                "time": 87.80000000447035
+              },
+              {
+                "name": "walk-begin",
+                "time": 165.20000000298023
+              },
+              {
+                "name": "walk-ready",
+                "time": 193.20000000298023
+              }
+            ],
+            "longWork": []
+          },
+          "walkLive": {
+            "connections": 1,
+            "snapshots": 0,
+            "replayed": 0,
+            "changes": 1
+          },
+          "requests": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 871
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-7e249482.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 4067
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/chunks/planner-baaba90b.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 7067
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/desk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 870
+            },
+            {
+              "path": "/festival.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 955
+            },
+            {
+              "path": "/chunks/dashboard-7e249482.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 4067
+            },
+            {
+              "path": "/api/program",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1346
+            },
+            {
+              "path": "/favicon.ico",
+              "method": "GET",
+              "status": 204,
+              "bytes": 0
+            },
+            {
+              "path": "/api/live",
+              "method": "GET",
+              "status": null,
+              "bytes": null
+            },
+            {
+              "path": "/chunks/walk-desk-b05235fc.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1732
+            },
+            {
+              "path": "/api/walk",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            {
+              "path": "/api/walk-change",
+              "method": "POST",
+              "status": 200,
+              "bytes": 159
+            }
+          ],
+          "requestFacts": {
+            "snapshot": {
+              "method": "GET",
+              "status": 200,
+              "bytes": 1624
+            },
+            "change": [
+              {
+                "method": "POST",
+                "status": 200,
+                "bytes": 159
+              }
+            ],
+            "live": [
+              {
+                "method": "GET",
+                "status": null,
+                "bytes": 0
+              }
+            ],
+            "scheduleChanges": 0,
+            "program": 2
+          }
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "cases": [
+      {
+        "name": "walk-normal",
+        "case": "normal",
+        "diff": {
+          "walkSnapshotBytes": 0,
+          "planMs": 30.299999997019768,
+          "blockingMs": 0
+        }
+      },
+      {
+        "name": "walk-detour",
+        "case": "detour",
+        "diff": {
+          "walkSnapshotBytes": 0,
+          "planMs": 31.100000001490116,
+          "blockingMs": 0,
+          "walkPropagationMs": 5.208998999999949,
+          "deskWalkMs": 27.5
+        }
+      },
+      {
+        "name": "walk-oneway",
+        "case": "oneway",
+        "diff": {
+          "walkSnapshotBytes": 0,
+          "planMs": 33.100000001490116,
+          "blockingMs": 0,
+          "walkPropagationMs": 0.7155829999996968,
+          "deskWalkMs": 27
+        }
+      }
+    ],
+    "homeGzipDelta": -8929,
+    "totalGzipDelta": 2657
+  },
+  "pass": true
+}

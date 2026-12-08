@@ -9,6 +9,8 @@ import {ScheduleError} from './board.js';
 import {openBoard} from './archive.js';
 import {calendar} from './calendar.js';
 import {connect} from './live.js';
+import {createWalkBoard} from './walk-board.js';
+import {createWalkGraph} from './walk.js';
 import {renderPage} from '../site/shell.js';
 
 function send(response,status,content,headers={}) {
@@ -61,6 +63,7 @@ async function readObject(request) {
 export async function startVenue(directory,options={}) {
   const manifest = await readBuild(directory);
   const board = await openBoard(makeProgram(options.extra),{historySize:options.historySize,filename:options.archive});
+  const walkBoard = createWalkBoard(createWalkGraph(),options.walkHistorySize ?? 24);
   const dataDelay = options.dataDelay ?? 0;
   if (!Number.isInteger(dataDelay) || dataDelay < 0 || dataDelay > 2000) throw new Error('赛程延时无效');
   const routes = new Map();
@@ -72,6 +75,7 @@ export async function startVenue(directory,options={}) {
   const connections = new Set();
   const requests = [];
   const live = {connections:0,snapshots:0,replayed:0,changes:0};
+  const walkLive = {connections:0,snapshots:0,replayed:0,changes:0};
   const server = http.createServer(async (request,response) => {
     const entry = {path:null,method:request.method,status:null,bytes:null};
     requests.push(entry);
@@ -80,7 +84,9 @@ export async function startVenue(directory,options={}) {
       entry.bytes = Number(response.getHeader('content-length') ?? 0);
     });
     response.once('close',() => {
-      if (entry.status === null) entry.status = entry.path === '/api/live' ? 200 : 'interrupted';
+      if (entry.status === null) {
+        entry.status = entry.path === '/api/live' || entry.path === '/api/walk-live' ? 200 : 'interrupted';
+      }
     });
     try {
       const uri = new URL(request.url,'http://localhost');
@@ -94,6 +100,10 @@ export async function startVenue(directory,options={}) {
           json(response,200,board.snapshot());
         } else if (name === '/api/live') {
           connect(request,response,board,uri.searchParams.get('after'),live);
+        } else if (name === '/api/walk') {
+          json(response,200,walkBoard.snapshot());
+        } else if (name === '/api/walk-live') {
+          connect(request,response,walkBoard,uri.searchParams.get('after'),walkLive);
         } else if (name === '/favicon.ico') {
           response.writeHead(204);
           response.end();
@@ -107,9 +117,11 @@ export async function startVenue(directory,options={}) {
         }
       } else if (name === '/api/change' && request.method === 'POST') {
         json(response,200,await board.apply(await readObject(request)));
+      } else if (name === '/api/walk-change' && request.method === 'POST') {
+        json(response,200,await walkBoard.apply(await readObject(request)));
       } else if (name === '/api/calendar' && request.method === 'POST') {
         const input = await readObject(request);
-        send(response,200,calendar(board.snapshot(),input),{
+        send(response,200,calendar(board.snapshot(),input,walkBoard.snapshot()),{
           'Content-Type':'text/calendar; charset=utf-8','Content-Disposition':'attachment; filename="festival.ics"',
         });
       } else throw new ScheduleError(405,'请求不受支持');
@@ -127,7 +139,7 @@ export async function startVenue(directory,options={}) {
     server.listen(options.port ?? 0,'127.0.0.1',resolve);
   });
   return {
-    url:'http://127.0.0.1:' + server.address().port,board,manifest,live,requests,
+    url:'http://127.0.0.1:' + server.address().port,board,walkBoard,manifest,live,walkLive,requests,
     async stop() {
       const complete = new Promise(resolve => server.close(resolve));
       for (const connection of connections) connection.destroy();

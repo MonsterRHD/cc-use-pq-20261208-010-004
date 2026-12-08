@@ -26,7 +26,7 @@ export function percentile(samples,quantile) {
 }
 
 function factMetrics(sample,manifest,kind) {
-  const resources = sample.requests.filter(row => row.path !== '/api/live');
+  const resources = sample.requests.filter(row => row.path !== '/api/live' && row.path !== '/api/walk-live');
   if (resources.some(row => ![200,204].includes(row.status))) throw new Error('浏览器请求遗漏或失败');
   const visitor = analyzeStages(sample.guestFacts,manifest,{
     home:manifest.entry,plan:manifest.features.plan,
